@@ -1,0 +1,55 @@
+@use "mixins" as *;
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--jme-space-sm);
+    min-height: 3rem;
+    padding-inline: var(--jme-space-lg);
+    border: 1px solid transparent;
+    border-radius: 0;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity var(--jme-state);
+
+    @include hover {
+      opacity: 0.8;
+    }
+
+    &:disabled,
+    &[aria-disabled="true"] {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+  }
+
+  .btn-primary {
+    background: var(--jme-action);
+    color: var(--jme-on-action);
+  }
+
+  .btn-secondary {
+    border-color: var(--jme-outline-variant);
+    color: var(--jme-action);
+  }
+
+  .btn-icon {
+    width: 3rem;
+    padding-inline: 0;
+  }
+
+  .btn-sm {
+    min-height: 2rem;
+    padding-inline: var(--jme-space-md);
+  }
+
+  .btn-sm.btn-icon {
+    width: 2rem;
+    padding-inline: 0;
+  }
+}

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--jme-surface-container-lowest);
+  --color-panel: var(--jme-background);
+  --color-fg: var(--jme-on-surface);
+  --color-muted: var(--jme-on-surface-variant);
+  --color-line: var(--jme-outline-variant);
+  --color-action: var(--jme-action);
+  --color-on-action: var(--jme-on-action);
+}

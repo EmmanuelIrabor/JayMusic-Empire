@@ -1,0 +1,39 @@
+@use "mixins" as *;
+
+@layer components {
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--jme-space-sm);
+  }
+
+  .input {
+    width: 100%;
+    min-height: 3rem;
+    padding: 12px var(--jme-space-md);
+    border: 1px solid var(--jme-outline-variant);
+    border-radius: var(--jme-radius-sm);
+    background: transparent;
+    color: var(--jme-on-surface);
+    font-size: 16px;
+    transition: border-color var(--jme-state);
+
+    &:focus {
+      border-color: var(--jme-action);
+    }
+
+    &[aria-invalid="true"] {
+      border-color: var(--jme-error);
+    }
+  }
+
+  textarea.input {
+    min-height: 8rem;
+    resize: vertical;
+  }
+
+  .field-error {
+    @include mono;
+    color: var(--jme-error);
+  }
+}

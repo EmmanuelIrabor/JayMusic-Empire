@@ -1,0 +1,57 @@
+@use "mixins" as *;
+
+@layer components {
+  .nudge {
+    display: inline-block;
+    transition: transform var(--jme-state);
+  }
+
+  a:hover .nudge {
+    transform: translateX(4px);
+  }
+
+  .enter {
+    animation: enter var(--jme-enter) both;
+  }
+
+  .marquee {
+    display: flex;
+    overflow: hidden;
+  }
+
+  .marquee-track {
+    display: flex;
+    flex-shrink: 0;
+    min-width: 100%;
+    justify-content: space-around;
+    gap: var(--jme-space-xl);
+    padding-right: var(--jme-space-xl);
+    animation: marquee 30s linear infinite;
+  }
+
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+
+  .spotlight {
+    background-image: radial-gradient(circle at center, var(--jme-surface-container-low), transparent 60%);
+  }
+
+  .disc {
+    border-radius: var(--jme-radius-full);
+    background: repeating-radial-gradient(circle, var(--jme-surface-container-highest) 0 1px, var(--jme-surface-container-lowest) 1px 3px);
+  }
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-100%);
+    }
+  }
+}

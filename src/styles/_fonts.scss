@@ -1,0 +1,48 @@
+@use "sass:map";
+@use "sass:string";
+
+$type: (
+  "display-lg": (family: syne, size: 56px, weight: 700, leading: 60px, tracking: -1.5px),
+  "display-lg-mobile": (family: syne, size: 32px, weight: 700, leading: 36px, tracking: -0.75px),
+  "display-md": (family: syne, size: 44px, weight: 600, leading: 48px, tracking: -1px),
+  "display-md-mobile": (family: syne, size: 28px, weight: 600, leading: 32px, tracking: -0.5px),
+  "headline-lg": (family: syne, size: 36px, weight: 600, leading: 40px, tracking: -0.5px),
+  "headline-lg-mobile": (family: syne, size: 24px, weight: 600, leading: 28px, tracking: -0.25px),
+  "headline-md": (family: syne, size: 28px, weight: 600, leading: 32px, tracking: -0.25px),
+  "title-lg": (family: montserrat, size: 22px, weight: 600, leading: 28px, tracking: 0px),
+  "title-md": (family: montserrat, size: 16px, weight: 600, leading: 22px, tracking: 0.25px),
+  "body-lg": (family: montserrat, size: 16px, weight: 400, leading: 24px, tracking: 0.1px),
+  "body-md": (family: montserrat, size: 14px, weight: 400, leading: 21px, tracking: 0.15px),
+  "label-lg": (family: montserrat, size: 13px, weight: 600, leading: 18px, tracking: 1.2px),
+  "label-sm": (family: montserrat, size: 12px, weight: 600, leading: 16px, tracking: 1.5px),
+  "mono-md": (family: fira, size: 13px, weight: 500, leading: 18px, tracking: 0.75px),
+  "mono-sm": (family: fira, size: 12px, weight: 500, leading: 16px, tracking: 1px),
+);
+
+@mixin type($token) {
+  font-family: var(--font-#{map.get($token, family)});
+  font-size: map.get($token, size);
+  font-weight: map.get($token, weight);
+  line-height: map.get($token, leading);
+  letter-spacing: map.get($token, tracking);
+}
+
+@layer components {
+  @each $name, $token in $type {
+    @if not string.index($name, "-mobile") {
+      $mobile: map.get($type, "#{$name}-mobile");
+
+      .type-#{$name} {
+        @if $mobile {
+          @include type($mobile);
+
+          @media (min-width: 48rem) {
+            @include type($token);
+          }
+        } @else {
+          @include type($token);
+        }
+      }
+    }
+  }
+}

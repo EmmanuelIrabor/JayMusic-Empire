@@ -1,0 +1,32 @@
+@use "mixins" as *;
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: var(--jme-container);
+    margin-inline: auto;
+    padding-inline: var(--jme-page-margin);
+  }
+
+  .grid-page {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--jme-gutter);
+
+    @include desktop {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+  }
+
+  .section {
+    padding-block: var(--jme-space-section);
+  }
+
+  .hairline-top {
+    border-top: 1px solid var(--jme-outline-variant);
+  }
+
+  .hairline-bottom {
+    border-bottom: 1px solid var(--jme-outline-variant);
+  }
+}

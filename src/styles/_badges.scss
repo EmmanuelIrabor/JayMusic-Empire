@@ -1,0 +1,37 @@
+@use "mixins" as *;
+
+@layer components {
+  .badge {
+    @include mono(11px);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--jme-space-sm);
+    padding: var(--jme-space-xs) 12px;
+    border: 1px solid var(--jme-outline-variant);
+    border-radius: var(--jme-radius-full);
+  }
+
+  .badge-live::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: var(--jme-radius-full);
+    background: currentColor;
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+
+  .chip {
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+      background: var(--jme-action);
+      color: var(--jme-on-action);
+    }
+  }
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.3;
+    }
+  }
+}

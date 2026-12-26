@@ -1,0 +1,26 @@
+:root {
+  --jme-space-xs: 4px;
+  --jme-space-sm: 8px;
+  --jme-space-md: 16px;
+  --jme-space-lg: 24px;
+  --jme-space-xl: 32px;
+  --jme-space-section: 64px;
+  --jme-page-margin: 16px;
+  --jme-gutter: 16px;
+  --jme-container: 1280px;
+  --jme-radius-sm: 2px;
+  --jme-radius: 4px;
+  --jme-radius-md: 6px;
+  --jme-radius-lg: 8px;
+  --jme-radius-full: 9999px;
+  --jme-state: 150ms ease-out;
+  --jme-enter: 280ms cubic-bezier(0.2, 0, 0, 1);
+  --jme-exit: 180ms cubic-bezier(0.3, 0, 1, 1);
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --jme-page-margin: 32px;
+    --jme-gutter: 24px;
+  }
+}

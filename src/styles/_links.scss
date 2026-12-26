@@ -1,0 +1,44 @@
+@use "mixins" as *;
+
+@layer components {
+  .link {
+    color: var(--jme-action);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: opacity var(--jme-state);
+
+    @include hover {
+      opacity: 0.7;
+    }
+  }
+
+  .link-quiet {
+    color: var(--jme-on-surface-variant);
+    transition: color var(--jme-state);
+
+    @include hover {
+      color: var(--jme-action);
+    }
+  }
+
+  .link-nav {
+    @include mono;
+    color: var(--jme-on-surface-variant);
+    border-bottom: 2px solid transparent;
+    transition: color var(--jme-state), border-color var(--jme-state);
+
+    @include hover {
+      color: var(--jme-action);
+    }
+
+    &[aria-current="page"] {
+      color: var(--jme-action);
+      border-bottom-color: var(--jme-action);
+    }
+
+    @include desktop {
+      border-bottom-width: 1px;
+    }
+  }
+}

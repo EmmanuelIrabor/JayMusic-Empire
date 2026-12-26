@@ -1,0 +1,96 @@
+$light: (
+  "primary": #000000,
+  "on-primary": #FFFFFF,
+  "primary-container": #1C1B1B,
+  "on-primary-container": #858383,
+  "secondary": #5F5E5E,
+  "on-secondary": #FFFFFF,
+  "secondary-container": #E5E2E1,
+  "on-secondary-container": #666464,
+  "tertiary": #000000,
+  "on-tertiary": #FFFFFF,
+  "tertiary-container": #1D1B1A,
+  "on-tertiary-container": #868381,
+  "error": #BA1A1A,
+  "on-error": #FFFFFF,
+  "error-container": #FFDAD6,
+  "on-error-container": #93000A,
+  "background": #FDF8F8,
+  "on-background": #1C1B1B,
+  "surface": #FDF8F8,
+  "surface-dim": #DDD9D8,
+  "surface-bright": #FDF8F8,
+  "surface-container-lowest": #FFFFFF,
+  "surface-container-low": #F7F3F2,
+  "surface-container": #F1EDEC,
+  "surface-container-high": #EBE7E6,
+  "surface-container-highest": #E5E2E1,
+  "on-surface": #1C1B1B,
+  "surface-variant": #E0E3E3,
+  "on-surface-variant": #444748,
+  "outline": #747878,
+  "outline-variant": #C4C7C7,
+  "inverse-surface": #313030,
+  "inverse-on-surface": #F4F0EF,
+  "inverse-primary": #C9C6C5,
+  "shadow": #000000,
+  "scrim": #000000,
+);
+
+$dark: (
+  "primary": #C9C6C5,
+  "on-primary": #313030,
+  "primary-container": #0A0A0A,
+  "on-primary-container": #7B7979,
+  "secondary": #C9C6C5,
+  "on-secondary": #313030,
+  "secondary-container": #484646,
+  "on-secondary-container": #B7B4B4,
+  "tertiary": #CAC6C3,
+  "on-tertiary": #32302F,
+  "tertiary-container": #0B0A09,
+  "on-tertiary-container": #7C7977,
+  "error": #FFB4AB,
+  "on-error": #690005,
+  "error-container": #93000A,
+  "on-error-container": #FFDAD6,
+  "background": #141313,
+  "on-background": #E5E2E1,
+  "surface": #141313,
+  "surface-dim": #141313,
+  "surface-bright": #3A3939,
+  "surface-container-lowest": #0E0E0E,
+  "surface-container-low": #1C1B1B,
+  "surface-container": #201F1F,
+  "surface-container-high": #2B2A2A,
+  "surface-container-highest": #353434,
+  "on-surface": #E5E2E1,
+  "surface-variant": #444748,
+  "on-surface-variant": #C4C7C7,
+  "outline": #8E9192,
+  "outline-variant": #444748,
+  "inverse-surface": #E5E2E1,
+  "inverse-on-surface": #313030,
+  "inverse-primary": #5F5E5E,
+  "shadow": #000000,
+  "scrim": #000000,
+);
+
+@mixin theme($palette, $action, $on-action) {
+  @each $name, $value in $palette {
+    --jme-#{$name}: #{$value};
+  }
+
+  --jme-action: #{$action};
+  --jme-on-action: #{$on-action};
+}
+
+:root {
+  @include theme($dark, #ffffff, #000000);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  @include theme($light, #000000, #ffffff);
+  color-scheme: light;
+}

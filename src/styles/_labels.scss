@@ -1,0 +1,20 @@
+@use "mixins" as *;
+
+@layer components {
+  .label {
+    @include mono;
+    color: var(--jme-on-surface-variant);
+  }
+
+  .label-index {
+    @include mono(13px);
+
+    &::before {
+      content: "[ ";
+    }
+
+    &::after {
+      content: " ]";
+    }
+  }
+}

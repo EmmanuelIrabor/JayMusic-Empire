@@ -1,0 +1,43 @@
+@use "mixins" as *;
+
+@layer components {
+  .subnav {
+    display: flex;
+    width: 100%;
+    gap: var(--jme-space-xs);
+
+    @include desktop {
+      width: auto;
+      gap: var(--jme-space-sm);
+    }
+  }
+
+  .subnav-tab {
+    @include mono;
+    position: relative;
+    flex: 1;
+    padding: var(--jme-space-sm) var(--jme-space-sm);
+    border: 1px solid var(--jme-outline-variant);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color var(--jme-state);
+
+    &[aria-pressed="true"] {
+      color: var(--jme-on-action);
+    }
+
+    @include desktop {
+      flex: none;
+      padding-inline: var(--jme-space-md);
+    }
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--jme-space-md);
+    padding-block: var(--jme-space-sm);
+    border-bottom: 1px solid var(--jme-outline-variant);
+  }
+}
