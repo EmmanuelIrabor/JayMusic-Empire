@@ -12,8 +12,10 @@ export function ArtistCard({ artist }: Readonly<{ artist: (typeof artists)[numbe
       </div>
       <p className="label">{artist.genre}</p>
       <p className="type-body-md text-muted">{artist.bio}</p>
-      <TrackList tracks={artist.tracks} />
-      <button type="button" className="btn btn-primary">Listen Preview</button>
+      {/* <TrackList tracks={artist.tracks} /> */}
+      <a href={artist.preview} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+        Preview
+      </a>
     </article>
   );
 }

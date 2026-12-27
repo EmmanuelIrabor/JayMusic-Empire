@@ -8,7 +8,7 @@ export function CrestPanel() {
   return (
     <section className="flex flex-col border border-line bg-panel p-6 lg:border-y-0 lg:p-8">
       <div className="label flex justify-between">
-        <span>Crest · JME-01</span>
+        <span>JME</span>
         <span>Est. {site.year}</span>
       </div>
       <div className="spotlight grid flex-1 place-items-center py-8">
@@ -17,7 +17,7 @@ export function CrestPanel() {
       <div className="hidden items-center gap-4 border-t border-line pt-4 lg:flex">
         <span className="disc size-12" aria-hidden />
         <div className="flex-1">
-          <p className="label">Now spinning</p>
+          <p className="label">New Release</p>
           <p className="type-title-md uppercase text-action">{title} · {artist}</p>
         </div>
         <span className="label">{code}</span>

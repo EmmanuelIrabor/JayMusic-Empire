@@ -22,7 +22,7 @@ export function RosterView() {
       nav={
         <>
           <div className="w-full lg:hidden"><SubNav items={names} active={single} onSelect={setSingle} /></div>
-          <div className="hidden lg:block"><SubNav items={["Diptych view", ...names]} active={view} onSelect={setView} /></div>
+          <div className="hidden lg:block"><SubNav items={["All", ...names]} active={view} onSelect={setView} /></div>
         </>
       }
     >
@@ -36,7 +36,7 @@ export function RosterView() {
           </div>
         </Slide>
       </div>
-      <Link href="/roster/new" className="btn btn-secondary btn-sm self-end">+ Add artist</Link>
+      {/* <Link href="/roster/new" className="btn btn-secondary btn-sm self-end">+ Add artist</Link> */}
     </PageFrame>
   );
 }

@@ -2,8 +2,8 @@ export const site = {
   name: "Jaymusic Empire",
   handle: "@jaymusicempire",
   year: 2026,
-  cities: ["London", "Lagos", "Los Angeles"],
-  nowSpinning: { title: "Sable & Silk", artist: "Kaelo Vance", code: "JME-014" },
+  cities: ["Lagos", "NG",],
+  nowSpinning: { title: "Cassablanca", artist: "Shoday", code: "JME-07" },
 };
 
 export const navItems = [
@@ -16,8 +16,8 @@ export const navItems = [
 ];
 
 export const quickLinks = [
-  { eyebrow: "03 · Roster", title: "06 Artists", href: "/roster" },
-  { eyebrow: "05 · Releases", title: "180g Vinyl", href: "/releases" },
-  { eyebrow: "06 · Contact", title: "A&R Desk", href: "/contact" },
-  { eyebrow: "Audio stream", title: "Listen Live", href: "/releases" },
+  { eyebrow: "03 · Roster", title: "Artists", href: "/roster" },
+  { eyebrow: "05 · Releases", title: "latest", href: "/releases" },
+  { eyebrow: "06 · Contact", title: "Front Desk", href: "/contact" },
+  { eyebrow: "Audio stream", title: "Previews", href: "/releases" },
 ];

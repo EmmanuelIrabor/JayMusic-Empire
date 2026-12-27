@@ -18,14 +18,14 @@ export default function SplashPage() {
           <Image src={logo} alt={site.name} priority sizes="(min-width: 1024px) 512px, 296px" className="w-full" />
         </h1>
         <hr className="mt-2 w-48 border-line lg:w-md" />
-        <p className="label">The sound of permanence</p>
+        {/* <p className="label">The sound of permanence</p> */}
         <ButtonLink href="/home" className="w-full max-w-65 lg:w-auto">
-          Enter Empire <span className="nudge">→</span>
+          Continue <span className="nudge">→</span>
         </ButtonLink>
       </main>
       <footer className="label mx-6 flex justify-between border-t border-line py-4 lg:mx-0 lg:px-8">
-        <p className="lg:hidden">London · Lagos · LA</p>
-        <p className="hidden lg:block">JME — Monograph Edition</p>
+        <p className="lg:hidden">Lagos · NG</p>
+        <p className="hidden lg:block">JME</p>
         <p>
           <span className="normal-case lg:uppercase">{site.handle}</span>
           <span className="hidden lg:inline"> · © {site.year}</span>

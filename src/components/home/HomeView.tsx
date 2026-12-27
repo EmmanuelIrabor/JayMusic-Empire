@@ -11,7 +11,7 @@ export function HomeView() {
         <HeroIntro />
         <QuickLinks />
         <p className="label flex flex-wrap justify-between gap-2 border border-line px-4 py-2 lg:hidden">
-          <span>Now spinning</span>
+          <span>New Release</span>
           <span className="text-action">{site.nowSpinning.title} · {site.nowSpinning.code}</span>
         </p>
       </section>

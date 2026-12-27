@@ -34,7 +34,7 @@ export function Navbar() {
           </Link>
         ))}
       </nav>
-      <Link href="/releases" aria-label={`Play ${site.nowSpinning.title}`} className="btn btn-secondary btn-sm !hidden lg:!inline-flex">
+      <Link href="/releases" aria-label={`Play ${site.nowSpinning.title}`} className="btn btn-secondary btn-sm !hidden lg:!inline-flex hidden opacity-0">
         ▷ {site.nowSpinning.title}
       </Link>
       <MobileMenu open={open} pathname={pathname} onClose={() => setOpen(false)} />

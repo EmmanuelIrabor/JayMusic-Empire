@@ -7,12 +7,12 @@ import { SubNav } from "@/components/ui/SubNav";
 import { CopyField } from "./CopyField";
 
 const desks = [
-  { city: "London", hours: "Mon–Fri 10–19 GMT", phone: "+44 20 7946 0821", address: "14 White Post Lane, Hackney Wick, London E9 5EP" },
-  { city: "Lagos", hours: "", phone: "", address: "" },
-  { city: "LA", hours: "", phone: "", address: "" },
+  { city: "Lagos NG", hours: "Mon–Fri 9am-5pm", phone: "+2348134973305",  },
+  // { city: "Lagos", hours: "", phone: "", address: "" },
+  // { city: "LA", hours: "", phone: "", address: "" },
 ];
-const channels = [["A&R & demos", "ar"], ["Sync & licensing", "sync"], ["Press & bookings", "press"]];
-const email = "hello@jaymusicempire.com";
+const channels = ["A&R & demos", "Sync & licensing", "Press & bookings"];
+const email = "jaymusicempire@gmail.com";
 
 export function ContactView() {
   const [active, setActive] = useState(0);
@@ -26,18 +26,18 @@ export function ContactView() {
             <p className="label">{desk.city} desk {desk.hours && `· ${desk.hours}`}</p>
             <CopyField label="Email" value={email} />
             {desk.phone && <CopyField label="Phone" value={desk.phone} />}
-            <p className="label">Studio address</p>
-            <p className="type-body-md">{desk.address || "Details coming soon."}</p>
+            {/* <p className="label">Studio address</p>
+            <p className="type-body-md">{desk.address || "Details coming soon."}</p> */}
           </div>
         </Slide>
         <div className="flex flex-col gap-4">
           <h2 className="type-display-lg order-first uppercase text-action">Reach the Empire.</h2>
           <p className="type-body-lg hidden text-muted lg:block">No intake queues. Connect directly with our studio desks, A&R direction, or licensing team via email or telephone.</p>
           <ul className="border-t border-line">
-            {channels.map(([label, user]) => (
-              <li key={user} className="row label flex-wrap">
+            {channels.map((label) => (
+              <li key={label} className="row label flex-wrap">
                 <span>{label}</span>
-                <a className="link-quiet !text-action" href={`mailto:${user}@jaymusicempire.com`}>{user}@jaymusicempire.com</a>
+                <a className="link-quiet !normal-case !text-action" href={`mailto:${email}?subject=${encodeURIComponent(label)}`}>{email}</a>
               </li>
             ))}
           </ul>

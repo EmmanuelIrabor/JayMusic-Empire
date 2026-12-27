@@ -1,5 +1,5 @@
 export function TrackList({ tracks }: Readonly<{ tracks: string[][] }>) {
-  if (!tracks.length) return <p className="label">Track list coming soon</p>;
+   if (!tracks.length) return null;
 
   return (
     <ol className="border-t border-line">

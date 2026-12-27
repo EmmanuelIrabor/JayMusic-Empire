@@ -40,7 +40,7 @@ export function ServicesView() {
                 <li key={item} className="row label"><span className="text-action">{item}</span><span>Included</span></li>
               ))}
             </ul>
-            <a href="mailto:hello@jaymusicempire.com" className="btn btn-primary">Request Consultation →</a>
+            {/* <a href="mailto:jaymusicempire@gmail.com.com" className="btn btn-primary">Request Consultation →</a> */}
           </article>
         </Slide>
       </div>
