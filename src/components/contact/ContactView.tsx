@@ -33,14 +33,14 @@ export function ContactView() {
         <div className="flex flex-col gap-4">
           <h2 className="type-display-lg order-first uppercase text-action">Reach the Empire.</h2>
           <p className="type-body-lg hidden text-muted lg:block">No intake queues. Connect directly with our studio desks, A&R direction, or licensing team via email or telephone.</p>
-          <ul className="border-t border-line">
+          {/* <ul className="border-t border-line">
             {channels.map((label) => (
               <li key={label} className="row label flex-wrap">
                 <span>{label}</span>
                 <a className="link-quiet !normal-case !text-action" href={`mailto:${email}?subject=${encodeURIComponent(label)}`}>{email}</a>
               </li>
             ))}
-          </ul>
+          </ul> */}
           <div className="grid grid-cols-2 gap-2 sm:flex">
             <a href={`mailto:${email}`} className="btn btn-primary">Email Desk</a>
             {desk.phone && <a href={`tel:${desk.phone.replaceAll(" ", "")}`} className="btn btn-secondary">Call Desk</a>}

@@ -18,7 +18,7 @@ const chapters = [
     body: "Jaymusic Empire is an independent record label based in Lagos, Nigeria, committed to discovering talent, developing artists and bringing exceptional music to life. From music production and recording to artist development, distribution and promotion, we work across the creative and business sides of the industry to help artists build their identities, reach wider audiences and create lasting careers. Our vision is to contribute meaningfully to the evolving sound of Nigerian music while creating opportunities for talent to thrive."
   },
   {
-    tab: "Spotlight",
+    tab: "Management",
     title: "The people behind the vision.",
     body: "Behind Jaymusic Empire is a team of music professionals and creative minds working to shape talent, develop artists and move the label forward. Meet the individuals bringing experience, vision and direction to our work."
   },

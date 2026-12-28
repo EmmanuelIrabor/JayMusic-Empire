@@ -1,9 +1,9 @@
 export const site = {
   name: "Jaymusic Empire",
   handle: "@jaymusicempire",
-  year: 2026,
+  year: 2023,
   cities: ["Lagos", "NG",],
-  nowSpinning: { title: "Cassablanca", artist: "Shoday", code: "JME-07" },
+  nowSpinning: { title: "The Greatest", artist: "Azeem", code: "JME-07" },
 };
 
 export const navItems = [

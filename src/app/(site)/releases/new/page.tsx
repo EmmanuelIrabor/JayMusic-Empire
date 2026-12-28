@@ -7,7 +7,7 @@ const fields = [
   { name: "title", label: "Title" },
   { name: "artist", label: "Artist" },
   { name: "code", label: "Catalog code", placeholder: "JME-017" },
-  { name: "year", label: "Year", placeholder: "2026" },
+  { name: "year", label: "Year", placeholder: "2023" },
   { name: "format", label: "Format", options: ["LP", "EP", "7\"", "12\""] },
   { name: "tracks", label: "Tracks, one per line: title | 03:28", multiline: true },
 ];
