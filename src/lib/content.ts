@@ -48,12 +48,12 @@ export const services = [
     title: "Artist & Talent Management",
     summary: "Career direction · Artist representation",
     body: "We handle the business and professional side of an artist's career, providing guidance, coordination and representation that allow talent to focus on creating and performing. From career planning and industry relations to project coordination and professional development, we work to create the structure artists need to grow.",
-    includes: [
-      "Artist Career Management",
-      "Professional Representation",
-      "Brand & Partnership Coordination",
-      "Career Planning & Development",
-    ],
+    // includes: [
+    //   "Artist Career Management",
+    //   "Professional Representation",
+    //   "Brand & Partnership Coordination",
+    //   "Career Planning & Development",
+    // ],
   },
   {
     tab: "Distribution",

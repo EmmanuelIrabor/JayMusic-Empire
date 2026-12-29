@@ -35,11 +35,11 @@ export function ServicesView() {
             <Image src={studio} alt="Recording studio control room" className="aspect-video w-full border border-line object-cover" />
             <h2 className="type-headline-lg uppercase text-action">{service.title}</h2>
             <p className="type-body-md text-muted">{service.body || "Full details are coming soon."}</p>
-            <ul className="border-t border-line">
+            {/* <ul className="border-t border-line">
               {service.includes.map((item) => (
                 <li key={item} className="row label"><span className="text-action">{item}</span><span>Included</span></li>
               ))}
-            </ul>
+            </ul> */}
             {/* <a href="mailto:jaymusicempire@gmail.com.com" className="btn btn-primary">Request Consultation →</a> */}
           </article>
         </Slide>

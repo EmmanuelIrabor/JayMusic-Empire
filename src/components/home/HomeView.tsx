@@ -10,9 +10,9 @@ export function HomeView() {
       <section className="flex flex-col justify-between gap-12 lg:p-8 lg:pt-14">
         <HeroIntro />
         <QuickLinks />
-        <p className="label flex flex-wrap justify-between gap-2 border border-line px-4 py-2 lg:hidden">
+        <p className="label flex flex-wrap justify-between gap-2 border border-line px-4 py-3 lg:hidden">
           <span>New Release</span>
-          <span className="text-action">{site.nowSpinning.title} · {site.nowSpinning.code}</span>
+          <span className="text-action">{site.nowSpinning.title} By {site.nowSpinning.artist} · {site.nowSpinning.code}</span>
         </p>
       </section>
     </div>

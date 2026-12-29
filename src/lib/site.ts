@@ -3,7 +3,7 @@ export const site = {
   handle: "@jaymusicempire",
   year: 2023,
   cities: ["Lagos", "NG",],
-  nowSpinning: { title: "The Greatest", artist: "Azeem", code: "JME-07" },
+  nowSpinning: { title: "The Greatest", artist: "Azeem", code: "JME-01" },
 };
 
 export const navItems = [
