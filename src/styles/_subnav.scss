@@ -4,6 +4,10 @@
   .subnav {
     display: flex;
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
     gap: var(--jme-space-xs);
 
     @include desktop {
@@ -15,8 +19,8 @@
   .subnav-tab {
     @include mono;
     position: relative;
-    flex: 1;
-    padding: var(--jme-space-sm) var(--jme-space-sm);
+    flex: 1 0 auto;
+    padding: var(--jme-space-sm);
     border: 1px solid var(--jme-outline-variant);
     white-space: nowrap;
     cursor: pointer;
@@ -24,6 +28,10 @@
 
     &[aria-pressed="true"] {
       color: var(--jme-on-action);
+    }
+
+    &:focus-visible {
+      outline-offset: -2px;
     }
 
     @include desktop {
