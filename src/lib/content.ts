@@ -1,5 +1,14 @@
 import jhay from "../../public/media/jhay.jpg";
 import meeza from "../../public/media/meeza.jpg";
+import cassablanca from "../../public/media/cassablanca.jpeg";
+import cheche from "../../public/media/cheche.jpeg";
+import foladisco from "../../public/media/foladisco.jpeg";
+import ctrl from "../../public/media/ctrl.jpeg";
+import barry from "../../public/media/barry.jpeg";
+import sho from "../../public/media/sho.jpeg";
+import yng from "../../public/media/yng.jpeg";
+import azeem from "../../public/media/azeem.jpg";
+import type { StaticImageData } from "next/image";
 
 export const artists = [
   { name: "Meeza", code: "JME-01", genre: "Afro-fusion · Lagos / NG", image: meeza, bio: "Meeza, born Azeem Adumadeyin Toluwalashe, is a Nigerian recording artist and songwriter carving out his place in the evolving Afrobeats landscape. Beginning his musical journey as a rapper in 2015 before transitioning into singing in 2020, he has developed a sound that blends expressive melodies, fluid vocals and relatable storytelling. Drawing influences from Afrobeats, Afropop and contemporary African sounds, Meeza continues to explore new sonic territories while building a distinct artistic identity. With releases including Gbona featuring Zinoleesky, Yawa, Peace, Believe, Journey and his project Azeem: The Greatest, he is steadily expanding his catalogue and positioning himself for a wider audience.", preview:"https://open.spotify.com/artist/0M8Q605RhroqG5TJWMBDuK?si=MGv8sN2YQqegsnSKPTAqag&utm_source=copy-link", tracks: [["Crown in Velvet", "03:28"], ["Midnight Eko", "04:05"]] },
@@ -12,23 +21,23 @@ export type CatalogItem = {
   credit?: string;
   code?: string;
   format?: string;
-  image: string | null;
+  image: StaticImageData | null;
   tracks?: string[][];
 };
 
 export const releases: CatalogItem[] = [
-  { code: "JME-01", title: "Azeem the Greatest EP", artist: "Meeza", format: "EP", image: "/media/azeem.jpg", tracks: [] },
+  { code: "JME-01", title: "Azeem the Greatest EP", artist: "Meeza", format: "EP", image: azeem, tracks: [] },
 ];
 
 export const songsCleared: CatalogItem[] = [
-  { title: "Casablanca", artist: "Shoday", image: null },
-  { title: "Che Che", artist: "Young Jonn", image: null },
-  { title: "Disco", artist: "Fola", image: null },
-  { title: "CTRL", artist: "Kazez x Musta4a", image: null },
-  { title: "Jiggy Forever", artist: "Young Jonn", credit: "All production by Jhay2unez", image: null },
-  { title: "Kilode Feelings", artist: "Shoday", credit: "Produced by BY Linx", image: null },
-  { title: "Angel of My Life", artist: "Barry Jhay", credit: "Produced by BY Linx", image: null },
-  { title: "Done for Me", artist: "Barry Jhay", credit: "Produced by BY Linx", image: null },
+  { title: "Casablanca", artist: "Shoday", image: cassablanca },
+  { title: "Che Che", artist: "Young Jonn", image: cheche },
+  { title: "Disco", artist: "Fola", image: foladisco },
+  { title: "CTRL", artist: "Kazez x Musta4a", image: ctrl },
+  { title: "Jiggy Forever", artist: "Young Jonn", credit: "All production by Jhay2unez", image: yng },
+  { title: "Kilode Feelings", artist: "Shoday", credit: "Produced by BY Linx", image: sho },
+  { title: "Angel of My Life", artist: "Barry Jhay", credit: "Produced by BY Linx", image: barry },
+  { title: "Done for Me", artist: "Barry Jhay", credit: "Produced by BY Linx", image: barry },
 ];
 
 // export const releases = [
@@ -48,12 +57,12 @@ export const services = [
     title: "Artist & Talent Management",
     summary: "Career direction · Artist representation",
     body: "We handle the business and professional side of an artist's career, providing guidance, coordination and representation that allow talent to focus on creating and performing. From career planning and industry relations to project coordination and professional development, we work to create the structure artists need to grow.",
-    // includes: [
-    //   "Artist Career Management",
-    //   "Professional Representation",
-    //   "Brand & Partnership Coordination",
-    //   "Career Planning & Development",
-    // ],
+    includes: [
+      "Artist Career Management",
+      "Professional Representation",
+      "Brand & Partnership Coordination",
+      "Career Planning & Development",
+    ],
   },
   {
     tab: "Distribution",
