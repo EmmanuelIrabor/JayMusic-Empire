@@ -10,6 +10,7 @@ import { Slide } from "@/components/ui/Slide";
 import { SubNav } from "@/components/ui/SubNav";
 import drey from "../../../public/media/drey.jpg";
 import optimist from "../../../public/media/optimist.jpg";
+import jerry from "../../../public/media/jerry.jpeg"
 
 const chapters = [
   {
@@ -36,7 +37,7 @@ const management = [
     name: "Jerry Michael",
     alias: "M Jayz",
     role: "A&R | Talent Manager | Music Executive",
-    image: null,
+    image: jerry,
     bio: "Jerry Michael, professionally known as M Jayz, is an A&R executive, talent manager, and music business professional shaping the careers of emerging African music talent. An alumnus of the Music Business Academy for Africa, his work spans talent discovery, artist development, producer management, music rights, and project execution.",
   },
   {
